@@ -1,0 +1,33 @@
+{
+  "rows_raw_all_history": 5804,
+  "rows_in_2014_2025": 3019,
+  "duplicate_dates_removed": 0,
+  "rows_with_missing_values_removed": 0,
+  "rows_with_non_positive_price_removed": 0,
+  "weekend_dates_found": 0,
+  "distributions_applied_2014_2025": 48,
+  "distributions_not_on_a_trading_day": 0,
+  "study_trading_days": 2766,
+  "study_first_date": "2015-01-02",
+  "study_last_date": "2025-12-31",
+  "training_days": 2014,
+  "testing_days": 752,
+  "trading_days_per_year": {
+    "2015": 252,
+    "2016": 252,
+    "2017": 251,
+    "2018": 251,
+    "2019": 252,
+    "2020": 253,
+    "2021": 252,
+    "2022": 251,
+    "2023": 250,
+    "2024": 252,
+    "2025": 250
+  },
+  "dividends_in_study_window_$": 62.975683999999994,
+  "largest_abs_daily_return_pct": 11.92309888054045,
+  "largest_abs_return_date": "2020-03-16",
+  "nav_first_study_day": 205.459294,
+  "nav_last_study_day": 681.812269
+}
